@@ -48,10 +48,10 @@ SalesChamp is a substantial team project, and its repository contains the projec
 We are currently building together as a three-member team:
 
 | Contributor | GitHub |
-| --- | --- | --- |
-| **Salman Khan** | [@Salman-Sensei](https://github.com/Salman-Sensei) | 
+|---|---|
+| **Salman Khan** | [@Salman-Sensei](https://github.com/Salman-Sensei) |
 | **Jawad Ul Hassan** | [@jawadUlHassan069](https://github.com/jawadUlHassan069) |
-| **Umer Hussain** | [@legendSirUmer](https://github.com/legendSirUmer) | 
+| **Umer Hussain** | [@legendSirUmer](https://github.com/legendSirUmer) |
  
 
 ## How we build
