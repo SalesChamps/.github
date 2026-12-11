@@ -47,13 +47,12 @@ SalesChamp is a substantial team project, and its repository contains the projec
 
 We are currently building together as a three-member team:
 
-| Contributor | GitHub | SalesChamp project focus |
+| Contributor | GitHub |
 | --- | --- | --- |
-| **Umer Hussain** | [@legendSirUmer](https://github.com/legendSirUmer) | Agent orchestration, workflow coordination, and CRM/SAP integration architecture |
-| **Jawad Ul Hassan** | [@jawadUlHassan069](https://github.com/jawadUlHassan069) | Backend engineering, data, and enterprise integrations |
-| **Salman Khan** | [@Salman-Sensei](https://github.com/Salman-Sensei) | Frontend and Command OS, quality assurance, and project documentation |
-
-*The focus areas above describe our responsibilities on SalesChamp; they are not permanent job titles.*
+| **Salman Khan** | [@Salman-Sensei](https://github.com/Salman-Sensei) | 
+| **Jawad Ul Hassan** | [@jawadUlHassan069](https://github.com/jawadUlHassan069) |
+| **Umer Hussain** | [@legendSirUmer](https://github.com/legendSirUmer) | 
+ 
 
 ## How we build
 
